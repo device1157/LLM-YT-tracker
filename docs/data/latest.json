@@ -1,35 +1,65 @@
 {
-  "generated_at": "2026-12-07T07:36:48.516Z",
+  "generated_at": "2026-12-08T01:45:01.578Z",
   "stats": {
     "channels": {
       "total": 2
     },
     "videos": {
-      "total": 36,
+      "total": 37,
       "by_transcript_status": {
-        "complete": 36
+        "complete": 37
       },
       "by_analysis_status": {
-        "complete": 36
+        "complete": 37
       },
-      "ready": 36,
+      "ready": 37,
       "awaiting_transcript": 0,
       "awaiting_analysis": 0
     },
     "transcripts": {
-      "total": 36,
+      "total": 37,
       "by_status": {
-        "complete": 36
+        "complete": 37
       }
     },
     "analysis": {
-      "total": 36,
+      "total": 37,
       "by_status": {
-        "complete": 36
+        "complete": 37
       }
     },
     "jobs": {
       "recent": [
+        {
+          "job_name": "analyse",
+          "status": "success",
+          "started_at": "2026-12-08T01:44:55.636Z",
+          "finished_at": "2026-12-08T01:45:00.693Z",
+          "items_processed": 1,
+          "items_succeeded": 1,
+          "items_failed": 0,
+          "error_message": null
+        },
+        {
+          "job_name": "transcript",
+          "status": "success",
+          "started_at": "2026-12-08T01:44:49.185Z",
+          "finished_at": "2026-12-08T01:44:54.824Z",
+          "items_processed": 1,
+          "items_succeeded": 1,
+          "items_failed": 0,
+          "error_message": null
+        },
+        {
+          "job_name": "ingest",
+          "status": "success",
+          "started_at": "2026-12-08T01:44:43.639Z",
+          "finished_at": "2026-12-08T01:44:48.379Z",
+          "items_processed": 2,
+          "items_succeeded": 2,
+          "items_failed": 0,
+          "error_message": null
+        },
         {
           "job_name": "analyse",
           "status": "success",
@@ -49,36 +79,6 @@
           "items_succeeded": 0,
           "items_failed": 0,
           "error_message": null
-        },
-        {
-          "job_name": "ingest",
-          "status": "success",
-          "started_at": "2026-12-07T07:36:41.051Z",
-          "finished_at": "2026-12-07T07:36:45.916Z",
-          "items_processed": 2,
-          "items_succeeded": 2,
-          "items_failed": 0,
-          "error_message": null
-        },
-        {
-          "job_name": "analyse",
-          "status": "success",
-          "started_at": "2026-12-06T20:15:32.721Z",
-          "finished_at": "2026-12-06T20:15:32.724Z",
-          "items_processed": 0,
-          "items_succeeded": 0,
-          "items_failed": 0,
-          "error_message": null
-        },
-        {
-          "job_name": "transcript",
-          "status": "success",
-          "started_at": "2026-12-06T20:15:31.928Z",
-          "finished_at": "2026-12-06T20:15:31.930Z",
-          "items_processed": 0,
-          "items_succeeded": 0,
-          "items_failed": 0,
-          "error_message": null
         }
       ]
     }
@@ -90,15 +90,15 @@
       "url": "https://www.youtube.com/channel/UCNJ1Ymd5yFuUPtn21xtRbbw/videos",
       "custom_url": "@aiexplained-official",
       "thumbnail_url": "https://yt3.ggpht.com/GFuvgO3IZvs5XkYOxyLoWQto2lyY6-7Ob-7sfZRyoann4eBgvBMxuGgSVU1cvBgRCgAn41St7g=s800-c-k-c0x00ffffff-no-rj",
-      "subscriber_count": 461000,
-      "video_count": 165,
-      "last_ingested_at": "2026-12-07T07:36:41.184Z",
-      "videos_total": 26,
-      "transcripts_complete": 26,
+      "subscriber_count": 462000,
+      "video_count": 166,
+      "last_ingested_at": "2026-12-08T01:44:43.770Z",
+      "videos_total": 27,
+      "transcripts_complete": 27,
       "transcripts_failed": 0,
-      "analysis_complete": 26,
+      "analysis_complete": 27,
       "analysis_transcript_failed": 0,
-      "latest_published_at": "2026-11-19T20:03:10Z"
+      "latest_published_at": "2026-12-07T15:40:40Z"
     },
     {
       "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -108,7 +108,7 @@
       "thumbnail_url": "https://yt3.ggpht.com/ytc/AIdro_nDvyq2NoPL626bk1IbxQ94SfQsD-B0qgZchghtQNkLWoEz=s800-c-k-c0x00ffffff-no-rj",
       "subscriber_count": 1800000,
       "video_count": 17,
-      "last_ingested_at": "2026-12-07T07:36:41.184Z",
+      "last_ingested_at": "2026-12-08T01:44:43.770Z",
       "videos_total": 10,
       "transcripts_complete": 10,
       "transcripts_failed": 0,
@@ -118,6 +118,53 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "S402tNrNeg4",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T15:40:40Z",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel": "AI Explained",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "thumbnail_url": "https://i.ytimg.com/vi/S402tNrNeg4/maxresdefault.jpg",
+      "speakers": [
+        "Dario Amodei",
+        "Sam Altman",
+        "Jared Kaplan",
+        "Sam McCandlish",
+        "Kshitij Sachan",
+        "Jackson Kernion",
+        "Arnaud Autef",
+        "Boaz Barak",
+        "Shaya Zarkesh",
+        "Ege Erdil",
+        "Joshua Achiam",
+        "Scott Alexander"
+      ],
+      "topics": [
+        "AI governance and pacing",
+        "NSA cryptography restrictions",
+        "frontier model safety",
+        "agent containment",
+        "compute thresholds"
+      ],
+      "themes": [
+        "Safety",
+        "Policy",
+        "Research"
+      ],
+      "summary": "This video covers recent developments regarding national security and AI governance, including the NSA weighing restrictions on AI-powered cryptography, OpenAI walling off cryptography research, and ongoing debates from labs like Anthropic and OpenAI about pacing frontier models, maintaining human control, and navigating unpredictable near-term AI capabilities.",
+      "transcript_source": "video_description",
+      "transcript_status": "complete",
+      "analysis_status": "complete",
+      "analysis_model": "gemini-2.5-flash",
+      "prompt_version": "video-analysis-v1",
+      "status": "ready",
+      "confidence": 0.85,
+      "ingestion_source": "youtube_api",
+      "transcript_error": "Used description as fallback because captions and Whisper failed.",
+      "analysis_error": null
+    },
     {
       "video_id": "KGA7B_c_S4s",
       "date": "2026-11-19",
