@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:49:36.996Z",
+  "generated_at": "2026-12-16T16:58:50.019Z",
   "stats": {
     "channels": {
       "total": 2
@@ -33,6 +33,36 @@
         {
           "job_name": "analyse",
           "status": "success",
+          "started_at": "2026-12-16T16:58:49.184Z",
+          "finished_at": "2026-12-16T16:58:49.188Z",
+          "items_processed": 0,
+          "items_succeeded": 0,
+          "items_failed": 0,
+          "error_message": null
+        },
+        {
+          "job_name": "transcript",
+          "status": "success",
+          "started_at": "2026-12-16T16:58:48.346Z",
+          "finished_at": "2026-12-16T16:58:48.349Z",
+          "items_processed": 0,
+          "items_succeeded": 0,
+          "items_failed": 0,
+          "error_message": null
+        },
+        {
+          "job_name": "ingest",
+          "status": "success",
+          "started_at": "2026-12-16T16:58:42.630Z",
+          "finished_at": "2026-12-16T16:58:47.501Z",
+          "items_processed": 2,
+          "items_succeeded": 2,
+          "items_failed": 0,
+          "error_message": null
+        },
+        {
+          "job_name": "analyse",
+          "status": "success",
           "started_at": "2026-12-16T05:49:36.422Z",
           "finished_at": "2026-12-16T05:49:36.424Z",
           "items_processed": 0,
@@ -45,36 +75,6 @@
           "status": "success",
           "started_at": "2026-12-16T05:49:35.852Z",
           "finished_at": "2026-12-16T05:49:35.853Z",
-          "items_processed": 0,
-          "items_succeeded": 0,
-          "items_failed": 0,
-          "error_message": null
-        },
-        {
-          "job_name": "ingest",
-          "status": "success",
-          "started_at": "2026-12-16T05:49:30.535Z",
-          "finished_at": "2026-12-16T05:49:35.257Z",
-          "items_processed": 2,
-          "items_succeeded": 2,
-          "items_failed": 0,
-          "error_message": null
-        },
-        {
-          "job_name": "analyse",
-          "status": "success",
-          "started_at": "2026-12-15T09:56:41.577Z",
-          "finished_at": "2026-12-15T09:56:41.579Z",
-          "items_processed": 0,
-          "items_succeeded": 0,
-          "items_failed": 0,
-          "error_message": null
-        },
-        {
-          "job_name": "transcript",
-          "status": "success",
-          "started_at": "2026-12-15T09:56:41.018Z",
-          "finished_at": "2026-12-15T09:56:41.020Z",
           "items_processed": 0,
           "items_succeeded": 0,
           "items_failed": 0,
@@ -92,7 +92,7 @@
       "thumbnail_url": "https://yt3.ggpht.com/GFuvgO3IZvs5XkYOxyLoWQto2lyY6-7Ob-7sfZRyoann4eBgvBMxuGgSVU1cvBgRCgAn41St7g=s800-c-k-c0x00ffffff-no-rj",
       "subscriber_count": 462000,
       "video_count": 166,
-      "last_ingested_at": "2026-12-16T05:49:30.622Z",
+      "last_ingested_at": "2026-12-16T16:58:42.760Z",
       "videos_total": 27,
       "transcripts_complete": 27,
       "transcripts_failed": 0,
@@ -108,7 +108,7 @@
       "thumbnail_url": "https://yt3.ggpht.com/ytc/AIdro_nDvyq2NoPL626bk1IbxQ94SfQsD-B0qgZchghtQNkLWoEz=s800-c-k-c0x00ffffff-no-rj",
       "subscriber_count": 1810000,
       "video_count": 17,
-      "last_ingested_at": "2026-12-16T05:49:30.622Z",
+      "last_ingested_at": "2026-12-16T16:58:42.760Z",
       "videos_total": 10,
       "transcripts_complete": 10,
       "transcripts_failed": 0,
