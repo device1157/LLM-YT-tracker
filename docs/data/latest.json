@@ -1,35 +1,65 @@
 {
-  "generated_at": "2026-12-17T12:46:08.769Z",
+  "generated_at": "2026-12-17T21:57:03.616Z",
   "stats": {
     "channels": {
       "total": 2
     },
     "videos": {
-      "total": 37,
+      "total": 38,
       "by_transcript_status": {
-        "complete": 37
+        "complete": 38
       },
       "by_analysis_status": {
-        "complete": 37
+        "complete": 38
       },
-      "ready": 37,
+      "ready": 38,
       "awaiting_transcript": 0,
       "awaiting_analysis": 0
     },
     "transcripts": {
-      "total": 37,
+      "total": 38,
       "by_status": {
-        "complete": 37
+        "complete": 38
       }
     },
     "analysis": {
-      "total": 37,
+      "total": 38,
       "by_status": {
-        "complete": 37
+        "complete": 38
       }
     },
     "jobs": {
       "recent": [
+        {
+          "job_name": "analyse",
+          "status": "success",
+          "started_at": "2026-12-17T21:56:56.756Z",
+          "finished_at": "2026-12-17T21:57:02.568Z",
+          "items_processed": 1,
+          "items_succeeded": 1,
+          "items_failed": 0,
+          "error_message": null
+        },
+        {
+          "job_name": "transcript",
+          "status": "success",
+          "started_at": "2026-12-17T21:56:50.396Z",
+          "finished_at": "2026-12-17T21:56:55.857Z",
+          "items_processed": 1,
+          "items_succeeded": 1,
+          "items_failed": 0,
+          "error_message": null
+        },
+        {
+          "job_name": "ingest",
+          "status": "success",
+          "started_at": "2026-12-17T21:56:44.671Z",
+          "finished_at": "2026-12-17T21:56:49.496Z",
+          "items_processed": 2,
+          "items_succeeded": 2,
+          "items_failed": 0,
+          "error_message": null
+        },
         {
           "job_name": "analyse",
           "status": "success",
@@ -49,36 +79,6 @@
           "items_succeeded": 0,
           "items_failed": 0,
           "error_message": null
-        },
-        {
-          "job_name": "ingest",
-          "status": "success",
-          "started_at": "2026-12-17T12:46:02.515Z",
-          "finished_at": "2026-12-17T12:46:07.095Z",
-          "items_processed": 2,
-          "items_succeeded": 2,
-          "items_failed": 0,
-          "error_message": null
-        },
-        {
-          "job_name": "analyse",
-          "status": "success",
-          "started_at": "2026-12-17T05:29:56.364Z",
-          "finished_at": "2026-12-17T05:29:56.367Z",
-          "items_processed": 0,
-          "items_succeeded": 0,
-          "items_failed": 0,
-          "error_message": null
-        },
-        {
-          "job_name": "transcript",
-          "status": "success",
-          "started_at": "2026-12-17T05:29:55.618Z",
-          "finished_at": "2026-12-17T05:29:55.621Z",
-          "items_processed": 0,
-          "items_succeeded": 0,
-          "items_failed": 0,
-          "error_message": null
         }
       ]
     }
@@ -91,14 +91,14 @@
       "custom_url": "@aiexplained-official",
       "thumbnail_url": "https://yt3.ggpht.com/GFuvgO3IZvs5XkYOxyLoWQto2lyY6-7Ob-7sfZRyoann4eBgvBMxuGgSVU1cvBgRCgAn41St7g=s800-c-k-c0x00ffffff-no-rj",
       "subscriber_count": 463000,
-      "video_count": 166,
-      "last_ingested_at": "2026-12-17T12:46:02.602Z",
-      "videos_total": 27,
-      "transcripts_complete": 27,
+      "video_count": 167,
+      "last_ingested_at": "2026-12-17T21:56:44.810Z",
+      "videos_total": 28,
+      "transcripts_complete": 28,
       "transcripts_failed": 0,
-      "analysis_complete": 27,
+      "analysis_complete": 28,
       "analysis_transcript_failed": 0,
-      "latest_published_at": "2026-12-07T15:40:40Z"
+      "latest_published_at": "2026-12-17T18:39:07Z"
     },
     {
       "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -108,7 +108,7 @@
       "thumbnail_url": "https://yt3.ggpht.com/ytc/AIdro_nDvyq2NoPL626bk1IbxQ94SfQsD-B0qgZchghtQNkLWoEz=s800-c-k-c0x00ffffff-no-rj",
       "subscriber_count": 1810000,
       "video_count": 17,
-      "last_ingested_at": "2026-12-17T12:46:02.602Z",
+      "last_ingested_at": "2026-12-17T21:56:44.810Z",
       "videos_total": 10,
       "transcripts_complete": 10,
       "transcripts_failed": 0,
@@ -118,6 +118,45 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "7GZkLqD6qJg",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17T18:39:07Z",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel": "AI Explained",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "thumbnail_url": "https://i.ytimg.com/vi/7GZkLqD6qJg/maxresdefault.jpg",
+      "speakers": [
+        "Dario Amodei"
+      ],
+      "topics": [
+        "GPT-6.3 Astra",
+        "Model 7",
+        "recursive self-improvement",
+        "hallucinations",
+        "eval awareness",
+        "AI alignment risks",
+        "autonomous research"
+      ],
+      "themes": [
+        "Model Release",
+        "Research",
+        "Safety",
+        "Benchmark"
+      ],
+      "summary": "This video covers recent developments in artificial intelligence, focusing on OpenAI's GPT-6.3 Astra, Anthropic's internal Model 7, recursive self-improvement, and the pace of AI progress. Topics include model capabilities, hallucinations, safety updates, eval awareness, autonomous research, and alignment risks discussed in recent papers and system cards.",
+      "transcript_source": "video_description",
+      "transcript_status": "complete",
+      "analysis_status": "complete",
+      "analysis_model": "gemini-2.5-flash",
+      "prompt_version": "video-analysis-v1",
+      "status": "ready",
+      "confidence": 0.85,
+      "ingestion_source": "youtube_api",
+      "transcript_error": "Used description as fallback because captions and Whisper failed.",
+      "analysis_error": null
+    },
     {
       "video_id": "S402tNrNeg4",
       "date": "2026-12-07",
